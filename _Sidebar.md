@@ -1,2 +1,2 @@
-- a
-- b
+# Best post
+- [as]()
