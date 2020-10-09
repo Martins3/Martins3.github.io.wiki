@@ -1,2 +1,5 @@
-## linux 
-- [mm]()
+
+## linux
+
+#### memory
+adsfafdsf
