@@ -1,1 +1,1 @@
-[about](./About-me.md) [mm]() [fs]()
+[about](../../wiki/About-me) [mm]() [fs]()
