@@ -1,1 +1,0 @@
-- [memory management](https://lwn.net/Articles/266320/)
