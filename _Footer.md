@@ -1,1 +1,1 @@
-[about](../../Notes/wiki/About-me) [mm]() [fs]()
+[about](./About-me) [mm]() [fs]()
