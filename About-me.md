@@ -1,1 +1,0 @@
-A Linux kernel, compiler, and vim enthusiast.

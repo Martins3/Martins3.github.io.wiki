@@ -1,5 +1,0 @@
-## linux
-
-#### memory
-
-## virtualization
